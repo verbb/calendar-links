@@ -44,5 +44,8 @@
         "handle": "calendar-links",
         "changelogUrl": "https://raw.githubusercontent.com/verbb/calendar-links/craft-5/CHANGELOG.md",
         "class": "verbb\\calendarlinks\\CalendarLinks"
+    },
+    "config": {
+        "sort-packages": true
     }
 }
