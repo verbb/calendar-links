@@ -2,7 +2,7 @@
     "name": "verbb/calendar-links",
     "description": "A Craft CMS plugin for generating calendar links and downloadable ICS events.",
     "type": "craft-plugin",
-    "version": "4.0.2",
+    "version": "4.1.0",
     "keywords": [
         "craft",
         "cms",
