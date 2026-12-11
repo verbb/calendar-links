@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+### Deprecated
+- Deprecated Calendar Links in favour of [Forest](https://verbb.io/craft-plugins/forest), which is also free. Calendar Links will remain available for Craft 5, but it won't be released for Craft 6. See [Other Plugins](https://verbb.io/craft-plugins/forest/docs/v1/get-started/other-plugins#calendar-links) to compare the Calendar Links and Forest syntax.
+
 ## 4.0.2 - 2026-09-14
 
 ### Changed
