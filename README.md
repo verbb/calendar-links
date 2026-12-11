@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> Calendar Links is deprecated and is being replaced by [Forest](https://verbb.io/craft-plugins/forest), which is also free. Calendar Links will remain available for Craft 5, but it won't be released for Craft 6. The [Other Plugins](https://verbb.io/craft-plugins/forest/docs/v1/get-started/other-plugins#calendar-links) page in the Forest docs compares the Calendar Links and Forest syntax.
+> Calendar Links is deprecated and is being replaced by [Forest](https://verbb.io/craft-plugins/forest), which is also free. Calendar Links won't receive any further updates. The [Other Plugins](https://verbb.io/craft-plugins/forest/docs/v1/get-started/other-plugins#calendar-links) page in the Forest docs compares the Calendar Links and Forest syntax.
 
 <p align="center"><img src="https://assets.verbb.io/plugins/calendar-links/calendar-links-icon.svg" width="100" height="100" alt="Calendar Links icon"></p>
 <h1 align="center">Calendar Links for Craft CMS</h1>
